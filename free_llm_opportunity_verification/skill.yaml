@@ -1,0 +1,8 @@
+name: free_llm_opportunity_verification
+title: Free and Low-Cost LLM Opportunity Verification
+description: Find free or low-cost LLM opportunities from API free tiers to subscription discounts, verify each candidate or promotion against official pages before presenting it as a choice, and rank the survivors by value, barrier and risk.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

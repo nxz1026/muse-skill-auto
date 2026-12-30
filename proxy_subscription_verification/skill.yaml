@@ -1,0 +1,8 @@
+name: proxy_subscription_verification
+title: Proxy Subscription Verification
+description: Find a cheap usable proxy subscription, verify required node cities and prices on official pages before ranking any provider, and order a trial-first purchase the user can test.
+category: Shopping
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

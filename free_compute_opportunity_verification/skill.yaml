@@ -1,0 +1,8 @@
+name: free_compute_opportunity_verification
+title: Free Compute Opportunity Verification
+description: Find free servers, VPS plans, cloud sandboxes and app hosting, verify access method, specs, barriers and reclaim rules on official pages before ranking or claiming one, and hand the claim over at login or verification.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
